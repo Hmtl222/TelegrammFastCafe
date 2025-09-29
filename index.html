@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="description" content="A brief description of the page">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="Rasul">
+    <script src="index.js"></script>
+    <title>MC</title>
+</head>
+<body>
+    <div class="product">
+    <img  src="https://as2.ftcdn.net/jpg/05/81/42/55/1000_F_581425504_CAYlDq3s7dsWsO0cxRF39WN2gyKtcs9d.jpg" width="100" alt="Бургер">
+    <h3>Burger 🍔</h3>
+    <p>Цена: $5</p>
+    <button onclick="addToCart('Burger 🍔', 5)">Buy</button>
+  </div>
+
+  <div class="product">
+    <img src="https://img.freepik.com/premium-vector/cartoon-chicken-nuggets-vector-illustration_340506-1.jpg" width="100" alt="Нагетсы">
+    <h3>Nuggets🍗</h3>
+    <p>Цена: $3</p>
+    <button onclick="addToCart('Nuggets🍗', 3)">Buy</button>
+  </div>
+
+  <div class="product">
+    <img src="https://img.freepik.com/premium-vector/cartoon-french-fries-fast-food_354412-9.jpg?w=360" width="100" alt="French Fries">
+    <h3>French Fries 🍟</h3>
+    <p>Цена: $2</p>
+    <button onclick="addToCart('French Fries 🍟', 2)">Buy</button>
+  </div>
+
+  <button onclick="sendOrder()">📦 Отправить заказ</button>
+</body>
+</html>
